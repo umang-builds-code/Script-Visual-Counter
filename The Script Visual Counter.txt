@@ -1,0 +1,15 @@
+print("Script Visual Counter")
+print()
+
+seconds = int(input("How many seconds is your video? "))
+clips = int(input("How many B-roll clips or images do you have? "))
+
+seconds_per_clip = seconds / clips
+
+print()
+print("Seconds per clip:", seconds_per_clip)
+
+if seconds_per_clip > 4:
+    print("Too boring. Add more visuals.")
+else:
+    print("Good pace.")
